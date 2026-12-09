@@ -1,5 +1,12 @@
 [
   {
+    "tag": "v0",
+    "timestamp": "20261209135557",
+    "readable_time": "2026-12-09 13:55:57",
+    "source_digest": "calciumion/new-api@sha256:3015ce453f9a0cc1b4f332e145b5006a813f0b9a03e7c7573fde9a6ae528f015",
+    "trigger_type": "自动执行"
+  },
+  {
     "tag": "v19",
     "timestamp": "20261208123546",
     "readable_time": "2026-12-08 12:35:46",
@@ -129,13 +136,6 @@
     "tag": "v1",
     "timestamp": "20261119093941",
     "readable_time": "2026-11-19 09:39:41",
-    "source_digest": "calciumion/new-api@sha256:d6effcdbc58175494765c0cc5954bdacb2300516eec79ba1a9c61f9b9fae7b49",
-    "trigger_type": "自动执行"
-  },
-  {
-    "tag": "v0",
-    "timestamp": "20261118092855",
-    "readable_time": "2026-11-18 09:28:55",
     "source_digest": "calciumion/new-api@sha256:d6effcdbc58175494765c0cc5954bdacb2300516eec79ba1a9c61f9b9fae7b49",
     "trigger_type": "自动执行"
   }
